@@ -8,7 +8,7 @@
       "summary": "Trim your aircraft in one press, not twenty. You choose how far one press moves the trim, and it glides there smoothly.",
       "repository": "flysimdev/TrimSpeedXP",
       "folder": "TrimSpeedXP",
-      "picture": "images/trimspeedxp.png"
+      "picture": "images/trimspeedxp-preview.png"
     },
     {
       "id": "cockpitgridviewxp",
@@ -17,7 +17,18 @@
       "summary": "Every cockpit view you need, one button away. Save your views in a grid and move between them with the hat switch.",
       "repository": "flysimdev/CockpitGridViewXP",
       "folder": "CockpitGridViewXP",
-      "picture": "images/cockpitgridviewxp.png"
+      "picture": "images/cockpitgridviewxp-preview.png"
+    },
+    {
+      "id": "c172-orthostreamxp",
+      "kind": "livery",
+      "name": "OrthoStreamXP Cessna 172",
+      "summary": "The OrthoStreamXP livery for X-Plane's own Cessna 172 SP: the standard, G1000 and seaplane versions.",
+      "repository": "flysimdev/c172-orthostreamxp",
+      "folder": "OrthoStreamXP_C172_liveries",
+      "aircraft": "Laminar Research/Cessna 172 SP",
+      "acf": "Cessna_172SP.acf",
+      "picture": "images/c172-orthostreamxp.png"
     }
   ]
 }
