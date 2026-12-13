@@ -20,6 +20,15 @@
       "picture": "images/cockpitgridviewxp-preview.png"
     },
     {
+      "id": "pilottabletxp",
+      "kind": "plugin",
+      "name": "PilotTabletXP",
+      "summary": "Your whole flight bag in one tablet: moving map, charts, flight planning, weather and checklists, inside X-Plane or on your iPad.",
+      "repository": "flysimdev/PilotTabletXP",
+      "folder": "PilotTabletXP",
+      "picture": "images/pilottabletxp-preview.png"
+    },
+    {
       "id": "c172-orthostreamxp",
       "kind": "livery",
       "name": "OrthoStreamXP Cessna 172",
