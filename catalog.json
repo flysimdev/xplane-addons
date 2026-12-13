@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "addons": [
+    {
+      "id": "trimspeedxp",
+      "kind": "plugin",
+      "name": "TrimSpeedXP",
+      "summary": "Trim your aircraft in one press, not twenty. You choose how far one press moves the trim, and it glides there smoothly.",
+      "repository": "flysimdev/TrimSpeedXP",
+      "folder": "TrimSpeedXP",
+      "picture": "images/trimspeedxp.png"
+    },
+    {
+      "id": "cockpitgridviewxp",
+      "kind": "plugin",
+      "name": "CockpitGridViewXP",
+      "summary": "Every cockpit view you need, one button away. Save your views in a grid and move between them with the hat switch.",
+      "repository": "flysimdev/CockpitGridViewXP",
+      "folder": "CockpitGridViewXP",
+      "picture": "images/cockpitgridviewxp.png"
+    }
+  ]
+}
