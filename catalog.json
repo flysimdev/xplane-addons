@@ -29,6 +29,15 @@
       "picture": "images/pilottabletxp-preview.png"
     },
     {
+      "id": "snowcoverxp",
+      "kind": "plugin",
+      "name": "SnowCoverXP",
+      "summary": "When it's snowy outside, it's snowy in X-Plane. With real weather on, the snow on the ground follows the real snow depth.",
+      "repository": "flysimdev/SnowCoverXP",
+      "folder": "SnowCoverXP",
+      "picture": "images/snowcoverxp-preview.png"
+    },
+    {
       "id": "c172-orthostreamxp",
       "kind": "livery",
       "name": "OrthoStreamXP Cessna 172",
